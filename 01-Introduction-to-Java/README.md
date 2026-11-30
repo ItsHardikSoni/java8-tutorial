@@ -109,7 +109,7 @@ Unlike some programming languages that directly execute compiled machine code, J
 
 ### Java Execution Process
 
-![Java execution process, from source code to program output](../images/Java-Program-Flow-Infographic.png)
+<img src="../images/Java-Program-Flow-Infographic.png" alt="Java execution process, from source code to program output" width="600">
 
 *Created by Ayush | Java 8 Tutorial*
 
@@ -175,7 +175,7 @@ Therefore, the same bytecode can run on different platforms.
 
 The JVM has several important components.
 
-![JVM Architecture](./images/jvm-architecture.png)
+<img src="../images/JVMArchitecture-Infographic-Flowchart.png" alt="JVM Architecture" width="600">
 
 *Created by Ayush | Java 8 Tutorial*
 
@@ -358,7 +358,7 @@ This is one of the most frequently asked questions in Java interviews.
 
 ### Relationship Between JVM, JRE, and JDK
 
-![JDK JRE JVM Architecture](./images/jdk-jre-jvm.png)
+<img src="../images/JDK-JRE-and-JVM-Explained.png" alt="JDK JRE JVM Architecture" width="600">
 
 *Created by Ayush | Java 8 Tutorial*
 
