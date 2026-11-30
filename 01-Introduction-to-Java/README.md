@@ -358,26 +358,9 @@ This is one of the most frequently asked questions in Java interviews.
 
 ### Relationship Between JVM, JRE, and JDK
 
-```text
-          +-------------------------+
-          |           JDK           |
-          |                         |
-          |  +-------------------+  |
-          |  |        JRE        |  |
-          |  |                   |  |
-          |  |  +-------------+  |  |
-          |  |  |     JVM     |  |  |
-          |  |  +-------------+  |  |
-          |  |                   |  |
-          |  |   Libraries      |  |
-          |  +-------------------+  |
-          |                         |
-          |  Compiler (javac)       |
-          |  Debugger (jdb)         |
-          |  Documentation (javadoc)|
-          |  Other Development Tools|
-          +-------------------------+
-```
+![JDK JRE JVM Architecture](./images/jdk-jre-jvm.png)
+
+*Created by Ayush | Java 8 Tutorial*
 
 *Note: This is a conceptual representation of the traditional Java architecture. Modern JDK distributions use modular components, so the JRE is not necessarily shipped as a separate directory or installation.*
 
