@@ -109,33 +109,9 @@ Unlike some programming languages that directly execute compiled machine code, J
 
 ### Java Execution Process
 
-```text
-       Java Source Code
-          Hello.java
-              |
-              |
-              v
-       Java Compiler
-           javac
-              |
-              |
-              v
-        Bytecode File
-          Hello.class
-              |
-              |
-              v
-      Java Virtual Machine
-             JVM
-              |
-              |
-              v
-       Machine Execution
-              |
-              |
-              v
-        Program Output
-```
+![Java execution process, from source code to program output](../images/Java-Program-Flow-Infographic.png)
+
+*Created by Ayush | Java 8 Tutorial*
 
 ### Step-by-Step Explanation
 
@@ -199,33 +175,9 @@ Therefore, the same bytecode can run on different platforms.
 
 The JVM has several important components.
 
-```text
-              JVM ARCHITECTURE
-                     |
-       +-------------+-------------+
-       |                           |
-       v                           v
-  Class Loader Subsystem     Runtime Data Areas
-       |                           |
-       |                    +------+------+
-       |                    |             |
-       v                    v             v
-   Loading              Method Area    Heap
-   Linking              Java Stack     PC Register
-   Initialization       Native Method Stack
-                              |
-                              v
-                     Execution Engine
-                              |
-                    +---------+---------+
-                    |         |         |
-                    v         v         v
-                   JIT     Interpreter  GC
-                  Compiler
-                    |
-                    v
-               Native Machine Code
-```
+![JVM Architecture](./images/jvm-architecture.png)
+
+*Created by Ayush | Java 8 Tutorial*
 
 ### Main Components of JVM
 
