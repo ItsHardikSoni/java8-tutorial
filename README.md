@@ -12,7 +12,7 @@ Whether you are learning Java for college, preparing for technical interviews, o
 
 ## Try the Interactive Learning Site
 
-Open [Java Trail](index.html) for a searchable chapter browser, a guided learning roadmap, progress tracking saved in your browser, and quick knowledge checks. It is a static site: no account, server, or installation is required. Open `index.html` in a browser, or serve the repository locally for the best browser compatibility:
+Open [Java Trail](index.html) for a searchable chapter browser, a guided learning roadmap, progress tracking saved in your browser, quick knowledge checks, and a formatted lesson reader. Lessons are fetched from the public GitHub repository, so an internet connection is required to read them. It is a static site: no account or application server is required. Open `index.html` in a browser, or serve the repository locally for the best browser compatibility:
 
 ```bash
 python3 -m http.server 8000
