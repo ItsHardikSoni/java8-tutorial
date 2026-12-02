@@ -10,16 +10,6 @@ Whether you are learning Java for college, preparing for technical interviews, o
 
 *Start learning: Explore the chapter-wise index below and follow the tutorials step by step.*
 
-## Try the Interactive Learning Site
-
-Open [Java Trail](index.html) for a searchable chapter browser, a guided learning roadmap, progress tracking saved in your browser, quick knowledge checks, and a formatted lesson reader. Lessons are fetched from the public GitHub repository, so an internet connection is required to read them. It is a static site: no account or application server is required. Open `index.html` in a browser, or serve the repository locally for the best browser compatibility:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then visit `http://localhost:8000`. Your completed-chapter progress stays in this browser on this device.
-
 ## 🗂️ Complete Learning Index
 
 Use this index to jump directly to a chapter, folder, topic, or practice program.
