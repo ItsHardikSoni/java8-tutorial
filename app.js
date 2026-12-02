@@ -81,7 +81,7 @@ function createChapterCard(chapter) {
     <h3>${chapter.title}</h3>
     <p>${chapter.description}</p>
     <div class="card-links">
-      <a href="${chapter.lesson}">Read lesson <span aria-hidden="true">→</span></a>
+      <a href="lesson.html?path=${encodeURIComponent(chapter.lesson)}">Read lesson <span aria-hidden="true">→</span></a>
       <a href="${chapter.practice}">${chapter.number <= 2 ? 'Open example' : 'Practice programs'} <span aria-hidden="true">↗</span></a>
     </div>`;
   card.querySelector('.done-toggle').addEventListener('click', () => {
