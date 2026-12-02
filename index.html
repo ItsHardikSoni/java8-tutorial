@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f2">
+    <meta name="description" content="A friendly, interactive path through Java fundamentals, Java 8, and practical programs.">
+    <title>Java Trail — Learn Java by doing</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Java Trail home">
+        <span class="brand-mark" aria-hidden="true">J</span>
+        <span>java<span class="brand-light">trail</span></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="#roadmap">Roadmap</a>
+        <a href="#chapters">Lessons</a>
+        <a href="#quiz">Quick quiz</a>
+        <a class="repo-link" href="README.md">Repository <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero page-width" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR JAVA LEARNING PATH</p>
+          <h1 id="hero-title">A little Java,<br><span class="title-accent">a lot more possible.</span></h1>
+          <p class="hero-description">Go from your first line of code to Java 8 and beyond. Learn at your pace, practice as you go, and pick up right where you left off.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#chapters">Explore the lessons <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#roadmap">See your roadmap</a>
+          </div>
+          <div class="hero-proof">
+            <span class="avatar-stack" aria-hidden="true"><i>01</i><i>02</i><i>03</i></span>
+            <span><strong>13 chapters</strong> · beginner to practical</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a Java code editor">
+          <div class="editor-window">
+            <div class="editor-top"><span></span><span></span><span></span><small>hello-java.java</small></div>
+            <div class="editor-body" aria-hidden="true">
+              <span class="line-no">01</span><code><b>public class</b> <em>HelloYou</em> {</code>
+              <span class="line-no">02</span><code>&nbsp;&nbsp;<b>public static void</b> main(String[] args) {</code>
+              <span class="line-no">03</span><code>&nbsp;&nbsp;&nbsp;&nbsp;System.out.println(</code>
+              <span class="line-no">04</span><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>"Hello, curious mind!"</strong>);</code>
+              <span class="line-no">05</span><code>&nbsp;&nbsp;}</code>
+              <span class="line-no">06</span><code>}</code>
+            </div>
+            <div class="editor-output"><span aria-hidden="true">▶</span> Hello, curious mind! <i>program finished</i></div>
+          </div>
+          <div class="float-note note-top"><span aria-hidden="true">✦</span> Small steps count</div>
+          <div class="float-note note-bottom"><span aria-hidden="true">✓</span> Your progress is saved</div>
+          <span class="hero-spark spark-one" aria-hidden="true">✳</span>
+          <span class="hero-spark spark-two" aria-hidden="true">✦</span>
+        </div>
+      </section>
+
+      <section class="roadmap-section" id="roadmap" aria-labelledby="roadmap-title">
+        <div class="page-width">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">A PATH, NOT A RACE</p>
+              <h2 id="roadmap-title">Your Java roadmap</h2>
+              <p class="section-intro">Start with the foundations. Each step builds on the one before it.</p>
+            </div>
+            <a class="text-link desktop-link" href="#chapters">Browse all chapters <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="roadmap-grid">
+            <a class="roadmap-card roadmap-foundations" href="#chapters" data-roadmap-filter="foundations">
+              <span class="roadmap-number">01 — 06</span>
+              <span class="roadmap-icon" aria-hidden="true">⌘</span>
+              <strong>Get the foundations</strong>
+              <span>Syntax, decisions, methods, and object-oriented thinking.</span>
+              <span class="roadmap-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="roadmap-card roadmap-practice" href="#chapters" data-roadmap-filter="practice">
+              <span class="roadmap-number">07 — 10</span>
+              <span class="roadmap-icon" aria-hidden="true">▤</span>
+              <strong>Build your toolkit</strong>
+              <span>Work confidently with arrays, strings, errors, and collections.</span>
+              <span class="roadmap-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="roadmap-card roadmap-modern" href="#chapters" data-roadmap-filter="modern">
+              <span class="roadmap-number">11 — 13</span>
+              <span class="roadmap-icon" aria-hidden="true">✳</span>
+              <strong>Explore what’s next</strong>
+              <span>Meet Java 8, concurrent programs, and database connections.</span>
+              <span class="roadmap-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapters-section page-width" id="chapters" aria-labelledby="chapters-title">
+        <div class="section-heading chapter-heading">
+          <div>
+            <p class="eyebrow">PICK UP ANYWHERE</p>
+            <h2 id="chapters-title">Find your next lesson</h2>
+            <p class="section-intro">Choose a chapter, search a topic, or continue where you left off.</p>
+          </div>
+          <div class="progress-card" aria-live="polite">
+            <span class="progress-icon" aria-hidden="true">✦</span>
+            <span><strong id="progress-count">0 of 13</strong><small>chapters completed</small></span>
+            <span class="progress-ring" id="progress-ring" role="img" aria-label="0 percent complete"><span id="progress-percent">0%</span></span>
+          </div>
+        </div>
+
+        <div class="chapter-tools">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="visually-hidden">Search lessons and topics</span>
+            <input id="chapter-search" type="search" placeholder="Search lessons, topics, or concepts..." autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <div class="filter-list" role="group" aria-label="Filter chapters">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span>13</span></button>
+            <button class="filter-button" type="button" data-filter="foundations" aria-pressed="false">Foundations</button>
+            <button class="filter-button" type="button" data-filter="practice" aria-pressed="false">Toolkit</button>
+            <button class="filter-button" type="button" data-filter="modern" aria-pressed="false">Java 8+</button>
+            <button class="filter-button" type="button" data-filter="completed" aria-pressed="false">Completed <span id="completed-filter-count">0</span></button>
+          </div>
+        </div>
+        <p class="results-label" id="results-label" aria-live="polite">Showing all 13 chapters</p>
+        <div class="chapter-grid" id="chapter-grid"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span aria-hidden="true">⌕</span>
+          <strong>No lessons found</strong>
+          <p>Try a different search or clear the selected filters.</p>
+          <button class="text-link" id="clear-filters" type="button">Show all chapters</button>
+        </div>
+      </section>
+
+      <section class="quiz-section" id="quiz" aria-labelledby="quiz-title">
+        <div class="quiz-layout page-width">
+          <div class="quiz-copy">
+            <p class="eyebrow">A QUICK CHECK-IN</p>
+            <h2 id="quiz-title">Warm up your Java brain.</h2>
+            <p>One question, no pressure. Give it a try and get a little explanation along the way.</p>
+            <div class="quiz-progress"><span id="quiz-step-label">Question 1 of 3</span><span class="quiz-progress-track"><i id="quiz-progress-bar"></i></span></div>
+          </div>
+          <div class="quiz-card" id="quiz-card">
+            <p class="quiz-topic" id="quiz-topic">JAVA BASICS</p>
+            <h3 id="quiz-question">Loading question…</h3>
+            <div class="quiz-options" id="quiz-options"></div>
+            <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+            <button class="button button-primary quiz-next" id="quiz-next" type="button" hidden>Next question <span aria-hidden="true">→</span></button>
+            <button class="button button-primary quiz-next" id="quiz-restart" type="button" hidden>Try again <span aria-hidden="true">↻</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="practice-banner page-width" aria-labelledby="practice-title">
+        <div class="practice-badge" aria-hidden="true">&lt;/&gt;</div>
+        <div>
+          <p class="eyebrow">READY TO TRY IT YOURSELF?</p>
+          <h2 id="practice-title">Reading is good. Building is better.</h2>
+          <p>Every chapter links to examples you can run and change on your own machine.</p>
+        </div>
+        <a class="button button-dark" href="03-Java-Basics/Practice-Programs/README.md">Start with a practice program <span aria-hidden="true">→</span></a>
+      </section>
+    </main>
+
+    <footer class="footer page-width">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">J</span><span>java<span class="brand-light">trail</span></span></a>
+      <p>Made for curious minds learning one concept at a time.</p>
+      <a href="CONTRIBUTING.md">Help improve this guide <span aria-hidden="true">↗</span></a>
+    </footer>
+  </body>
+</html>
