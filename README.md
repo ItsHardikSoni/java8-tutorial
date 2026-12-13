@@ -7,7 +7,7 @@
 [![Documentation License: CC BY 4.0](https://img.shields.io/badge/Documentation%20License-CC%20BY%204.0-lightgrey?style=flat)](LICENSE-DOCUMENTATION)
 ![Beginner Friendly](https://img.shields.io/badge/level-beginner%20friendly-brightgreen?style=flat)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![GitHub Repo Size](https://img.shields.io/github/repo-size/ItsHardikSoni/dsa-lab-programs)
+![GitHub Repo Size](https://img.shields.io/github/repo-size/ItsHardikSoni/java8-tutorial)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=flat)
 ![Learning](https://img.shields.io/badge/Purpose-Learning-blue?style=flat)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat)
