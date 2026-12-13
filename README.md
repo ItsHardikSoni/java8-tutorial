@@ -1,16 +1,16 @@
 # ☕ Java 8 Tutorial – Complete Java Programming Guide
 
 [![Java 8](https://img.shields.io/badge/Java-8-orange?style=flat&logo=openjdk&logoColor=white)](11-Java-8-Features/README.md)
-[![GitHub stars](https://img.shields.io/github/stars/ItsHardikSoni/java8-tutorial?style=flat&logo=github)](https://github.com/ItsHardikSoni/java8-tutorial/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/ItsHardikSoni/java8-tutorial?style=flat)](https://github.com/ItsHardikSoni/java8-tutorial/commits/main)
-[![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-yellow?style=flat)](LICENSE)
-[![Documentation License: CC BY 4.0](https://img.shields.io/badge/Documentation%20License-CC%20BY%204.0-lightgrey?style=flat)](LICENSE-DOCUMENTATION)
-![Beginner Friendly](https://img.shields.io/badge/level-beginner%20friendly-brightgreen?style=flat)
-[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![GitHub Repo Size](https://img.shields.io/github/repo-size/ItsHardikSoni/java8-tutorial)
-![Status](https://img.shields.io/badge/Status-Active-success?style=flat)
-![Learning](https://img.shields.io/badge/Purpose-Learning-blue?style=flat)
-![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat)
+[![GitHub Stars](https://img.shields.io/github/stars/ItsHardikSoni/java8-tutorial?style=flat&logo=github)](https://github.com/ItsHardikSoni/java8-tutorial/stargazers)
+[![Last Commit](https://img.shields.io/github/last-commit/ItsHardikSoni/java8-tutorial?style=flat)](https://github.com/ItsHardikSoni/java8-tutorial/commits/main)
+[![Repo Size](https://img.shields.io/github/repo-size/ItsHardikSoni/java8-tutorial?style=flat)](https://github.com/ItsHardikSoni/java8-tutorial)
+[![MIT License](https://img.shields.io/badge/Code%20License-MIT-yellow?style=flat)](LICENSE)
+[![CC BY 4.0](https://img.shields.io/badge/Docs-CC%20BY%204.0-lightgrey?style=flat)](LICENSE-DOCUMENTATION)
+[![Beginner Friendly](https://img.shields.io/badge/Level-Beginner%20Friendly-brightgreen?style=flat)]()
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat)](CONTRIBUTING.md)
+[![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![JDBC](https://img.shields.io/badge/Connectivity-JDBC-blue?style=flat)]()
+[![Learning Resource](https://img.shields.io/badge/Resource-Free%20Learning-success?style=flat)]()
 
 
 Welcome to the Java 8 Complete Tutorial repository!
