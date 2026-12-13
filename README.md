@@ -3,7 +3,7 @@
 [![Java 8](https://img.shields.io/badge/Java-8-orange?style=flat&logo=openjdk&logoColor=white)](11-Java-8-Features/README.md)
 [![GitHub stars](https://img.shields.io/github/stars/ItsHardikSoni/java8-tutorial?style=flat&logo=github)](https://github.com/ItsHardikSoni/java8-tutorial/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/ItsHardikSoni/java8-tutorial?style=flat)](https://github.com/ItsHardikSoni/java8-tutorial/commits/main)
-[![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue?style=flat)](LICENSE)
+[![Code License: MIT](https://img.shields.io/badge/Code%20License-MIT-yellow?style=flat)](LICENSE)
 [![Documentation License: CC BY 4.0](https://img.shields.io/badge/Documentation%20License-CC%20BY%204.0-lightgrey?style=flat)](LICENSE-DOCUMENTATION)
 ![Beginner Friendly](https://img.shields.io/badge/level-beginner%20friendly-brightgreen?style=flat)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
